@@ -29,11 +29,12 @@ We ask you to use **feature branches** when submitting pull requests. This makes
 1. Fork our repository.
 2. Clone your fork: `git clone git@github.com:you/piwik.git`
 3. Create feature branch: `git checkout -b my_feature`
-4. Develop your feature! Commit often! Add tests!
+4. Develop your feature, commit often and add tests.
 5. Push your branch: `git push origin my_feature`
-6. Submit your pull request! Try to explain what your feature does and why it should be a core feature!
+6. Submit your pull request and try to explain what your feature does and why it should be a core feature.
 
 If you are not sure whether your feature can be integrated into Piwik, don't hesitate to ask us! 
 
+### Other ways to contribute
 
 There are many other ways you can [participate](http://piwik.org/participate/) in Piwik! If you speak a language other than English consider helping to translate Piwik in your language. Piwik is already available in [45 languages](http://piwik.org/translations/), but each release there are new strings to translate and you can help by registering at [translations.piwik.org](http://translations.piwik.org)!
