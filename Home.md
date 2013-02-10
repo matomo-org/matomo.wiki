@@ -37,4 +37,4 @@ If you are not sure whether your feature can be integrated into Piwik, don't hes
 
 ### Other ways to contribute
 
-There are many other ways you can [participate](http://piwik.org/participate/) in Piwik! If you speak a language other than English consider helping to translate Piwik in your language. Piwik is already available in [45 languages](http://piwik.org/translations/), but each release there are new strings to translate and you can help by registering at [translations.piwik.org](http://translations.piwik.org)!
+There are many other ways you can [participate](http://piwik.org/participate/) in Piwik. If you speak a language other than English consider helping to translate Piwik in your language. Piwik is already available in [45 languages](http://piwik.org/translations/), but each release there are new strings to translate and you can help by registering at [translations.piwik.org](http://translations.piwik.org)!
