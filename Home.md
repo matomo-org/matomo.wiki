@@ -13,7 +13,7 @@ Piwik is a free web analytics tool that provides you with detailed reports on yo
 
 * Try [Troubleshooting](http://piwik.org/faq/troubleshooting/)
 * Ask a question in our [forums](http://forum.piwik.org)
-* Speak to us in IRC: [irc.freenode.net/#piwik](irc://irc.freenode.net#piwik)
+* Speak to us in IRC: [irc.freenode.net/#piwik](irc://irc.freenode.net#piwik) ([webchat](http://webchat.freenode.net/?channels=piwik&uio=MTE9NTE3a))
 
 
 ## Piwik for Developers
