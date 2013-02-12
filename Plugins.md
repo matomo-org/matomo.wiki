@@ -13,4 +13,5 @@ Over time a lot of people have written plugins for Piwik, some of which have lat
 | IPv6Usage | Piwik Plugin to track whether visitors are using IPv4 or IPv6 | https://github.com/halfdan/IPv6Usage |
 | Signup | Piwik as a self serve hosted web analytics solution |https://github.com/eristoddle/PiwikSignupPlugin |
 | SocialStats | Simple widget for Piwik getting live stats from Twitter and Facebook. | https://github.com/zeroline/SocialStats_piwik |
+| Trails | Trails is a plugin for piwik that visualizes user navigation patterns. | https://github.com/rasmusbergpalm/Trails |
 | UserSettingsExt | Hierarchical pie visualization for browser statistics | http://dev.piwik.org/trac/ticket/1558 | 
