@@ -22,6 +22,8 @@ If you are a developer and want to contribute code or bug fixes to Piwik, please
 
 In case you want to discuss your idea or feature with us you can subscribe to the [piwik-hackers](http://piwik.org/participate/development-process/#toc-mailing-lists) mailing list.
 
+If you're new to GitHub, learn the basics with our guide: [Contribute to Piwik with Git](http://piwik.org/participate/contributing-with-git/).
+
 ### How to submit a pull request
 
 We ask you to use **feature branches** when submitting pull requests. This makes it easier to merge or cherry-pick your commits. 
