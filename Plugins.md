@@ -5,7 +5,6 @@ Over time a lot of people have written plugins for Piwik, some of which have lat
 
 | Plugin | Description                                            | Link  |
 |:-------|--------------------------------------------------------|-------|
-| AttackAlert | A Piwik plugin which exports a widget which displays attack (tries) on your website (usage of https://phpids.org/) | https://github.com/DevDavido/AttackAlert |
 | AdminOverview | Adds a new tab called 'Overview' for admins, mainly providing read-only information about users and sites. | https://github.com/asyazwan/Piwik-AdminOverview |
 | CompareTwoDaysVisits | Compare two dates visits hourly | http://dev.piwik.org/trac/ticket/2486 |
 | DBObsecurity | DBObsecurity is a Piwik plugin to obscure our database user's password when stored in Piwik's config file. | https://github.com/vipsoft/DBObsecurity |
