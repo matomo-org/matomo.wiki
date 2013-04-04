@@ -32,8 +32,9 @@ We ask you to use **feature branches** when submitting pull requests. This makes
 2. Clone your fork: `git clone git@github.com:you/piwik.git`
 3. Create feature branch: `git checkout -b my_feature`
 4. Develop your feature, commit often and add tests.
-5. Push your branch: `git push origin my_feature`
-6. Submit your pull request and try to explain what your feature does and why it should be a core feature.
+5. Make sure all tests pass.
+6. Push your branch: `git push origin my_feature`
+7. Submit your pull request and try to explain what your feature does and why it should be a core feature.
 
 If you are not sure whether your feature can be integrated into Piwik, don't hesitate to ask us! 
 
