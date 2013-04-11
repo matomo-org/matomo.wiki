@@ -24,6 +24,8 @@ In case you want to discuss your idea or feature with us you can subscribe to th
 
 If you're new to GitHub, learn the basics with our guide: [Contribute to Piwik with Git](http://piwik.org/participate/contributing-with-git/).
 
+In case GitHub goes down, we maintain a backup Git Mirror at: [git.piwik.org](http://git.piwik.org/)
+
 ### How to submit a pull request
 
 We ask you to use **feature branches** when submitting pull requests. This makes it easier to merge or cherry-pick your commits. 
