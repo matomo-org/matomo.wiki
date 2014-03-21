@@ -143,21 +143,43 @@ In general, widgets have common elements, like title, buttons to refresh, minimi
 ...
 
 #Visitors
-**1.1.1** Alternative missing on "?" (help icon on H1): a title like "help" could solve. If you can't see, you don't know that clicking on title opens an help.
+**1.1.1** Alternative missing on "?" (help icon on H1): a title like "help" could solve. If you can't see, you don't know that clicking on title opens an help. Annotation icon, that appears under graph has the same problem.
 
 **1.3.1** menu check-box are non explicitly associated. See this is an option useful only to blind user. The solution can be postponed, seen it has effect on graph which is not the main way to access data used by blind people. http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/H44 
 
 **2.1.1** ? or H1 can't be clicked with Keyboard, and link doesn't move focus on Help paragraph. Once the help link will be operable, the help paragraph should have an id, so that the link can bring focus on it.
-Metrics menu, can't be accessed (opened, closed or checkbox inside)
+Metrics menu, can't be accessed (opened, closed or check-box inside)
+Annotations under graph can't be added.
 
 **2.4.6** This is not a vital question but headings are not correctly nested
 
-##Export funcion
-This function is in many widgets. 
+###Export menu
+This function is in many widgets and could be very useful for those data and graphs that are not directivity accessible. Using other software to access data could always be the alternative while Piwik team fixes accessibility. Think about **prioritize** this fix.
+*Think also about not opening it horizontally, but under the icon. In some cases the use could be difficult because it shifts commands on the right. In some other cases when used in widgets may not adapt to all resolutions and columns arrangement*
 
-**1.1.1** Alternative missing, _TITLES are used, ALT are required on icons
+**1.1.1** Alternative missing, TITLES are used, ALT are required on icons. RSS icon has no ALT. Export as image also is missing ALT, but can be left blank.
 
-**2.1.1** No access with keyboard
+**1.3.1** Menu item should be put in HTML list element `<ul>`
+
+**2.1.1** No access with keyboard. Export has image can't be operated neither the pop-up. 
+**A function that directly asks to save image, would be more accessible as alternative, image in pop-up "Export as image" must have a TABINDEX**
 
 **1.4.3**  Contrast of red on gray is not valid, a substitution could be #991E16 on #D9D9D9
 
+###Rows to display (select)
+This select could just be a simple select, if not so, much work must be done, especially with WAI-ARIA http://www.w3.org/TR/wai-aria/complete#list
+
+As usual the most relevant error is:
+
+**2.1.1** No access with keyboard
+
+This control is issued in Chris' analysis at https://github.com/piwik/piwik/wiki/Accessibility-report#visitorsvisitor-log
+
+##Visitors/Visitor Log
+**1.1.1** ALT on icons in visitors column, no alt on footer icon "View detailed visitor log"
+
+**1.4.1** Link can be distinguished from simple text only because of their color. An underline is needed at least for links that are in content. Menus, or so don't need underline
+
+**1.4.3** Contrast blue / gray #1E93D1 / #F2F2F2 of links
+
+**2.1.1** No access with keyboard on NEXT list link, under table and on "View detailed visitor log" in the footer. Same happens to limitSelection select, but said once forever in previous paragraph (Rows to display (select))
