@@ -1,4 +1,4 @@
-![Piwik Logo](http://piwik.org/wp-content/themes/piwik/img/logo_subpage.png)
+![Piwik Logo](httphttp://forum.piwik.org/templates/piwik/images/piwik-banner-logo.png)
 
 Piwik is a free web analytics tool that provides you with detailed reports on your website's visitors, your marketing campaigns and much more. Piwik is an **open source** alternative to Google Analytics, available in 
 **45 languages**, and has been downloaded more than **1 million times**!
