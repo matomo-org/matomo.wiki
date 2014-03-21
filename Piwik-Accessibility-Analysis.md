@@ -1,6 +1,9 @@
 #Introduction
 This analysis has the goal to point WCAG 2 AA level Piwik errors.
 Errors have been automatically checked with www.validatore.it (an Italian AChecker version) and after, the interface has been manually analyzed with Firefox 27 on WinXP PC.
+
+The target of analysis is Piwik 2.1.1-b3 cloned by Github master branch. The task is about [development ticket 4167](http://dev.piwik.org/trac/ticket/4167)
+
 This document structure tries to replicate the Evaluation report written by Matthieu Aubry and based on Chris Hofstader blind user test with NVDA Win 8.1 and Firefox https://github.com/piwik/piwik/wiki/Accessibility-report.
 
 Any error, is marked with corresponding WCAG 2 success criterion, in order to facilitate understanding and correction. In fact for any criterion are well documented techniques http://www.w3.org/WAI/WCAG20/quickref/.
