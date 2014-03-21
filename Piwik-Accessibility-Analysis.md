@@ -1,6 +1,3 @@
-
-#Piwik Accessibility Analysis
-
 #Introduction
 This analysis has the goal to point WCAG 2 AA level Piwik errors.
 Errors have been automatically checked with www.validatore.it (an Italian AChecker version) and after, the interface has been manually analyzed.
