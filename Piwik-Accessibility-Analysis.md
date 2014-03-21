@@ -1,3 +1,5 @@
+(this document is still in progress)
+
 #Introduction
 This analysis has the goal to point WCAG 2 AA level Piwik errors.
 Errors have been automatically checked with www.validatore.it (an Italian AChecker version) and after, the interface has been manually analyzed.
@@ -120,16 +122,33 @@ The visibility of segments menu are also not reachable by keyboard.
 ##Dashboard content: Widgets
 *Before fixing accessibility of widgets, is importaznt to consider if it is worth the effort: same information of widgets is present in corresponding pages. Maybe fixing page accessibility could be enough, at list in the beginning of accessifying process*
 
-HTML5 gives attributes to define page regions, using them helps to satisfy forward compatibility. It could help also  use `<main> <header>` and `<footer>` elements to structure page. This is true form dashboard page, but also for all the other ones.
+HTML5 gives attributes to define page regions, using them helps to satisfy forward compatibility. It could help also  use `<main> <header>` and `<footer>` elements to structure page. This is true form dashboard page, but also for all the other ones. 
+We don't know if a widget must be considered an `<aside>` or a `<section>` of the page, in any case using an H1,2 or 3 for its title could help user to find them.
 
-In general, widgets have common elements, like title, buttons to refresh, minimize etc. Some of widgets' components are also found in other parts of the application, like widgets containing tables that have controls to export data or change visualization. We'll avoid repeating for all widgets same issues, and make just one list. We don't know if a widget must be considered an `<aside>` or a `<section>` of the page, in any case using an H1,2 or 3 for its title could help user to find them.
+In general, widgets have common elements, like title, buttons to refresh, minimize etc. Some of widgets' components are also found in other parts of the application, like widgets containing tables that have controls to export data or change visualization. We'll avoid repeating for all widgets same issues, or list all of them here. We'll do it later, when analyzing pages.
 
 **Widgets have the option to rearrange them with drag'n'drop, also if this can be "accessified" this is not a Piwik core function so it can be ignored.**
-
 
 
 **1.1.1** Alternatives on buttons must be put first of all in ALT attribute, not on TITLE. **Important** If an image is the icon of a text that immediately follows the icon, the ALT text should be empty (we refer for example to browser table)
 
 **2.1.1** like  many parts of Piwik, content is hardly operable with keyboard (minimize, refresh but also export, show rows drop-down etc.) especially those who appear only on mouse over. Without mouse, they are not visible!
 
+...
+
+#Visitors
+**1.1.1** Alternative missing on "?" (help icon on H1): a title like "help" could solve. If you can't see, you don't know that clicking on title opens an help.
+
+**1.3.1** menu check-box are non explicitly associated. See this is an option useful only to blind user. The solution can be postponed, seen it has effect on graph which is not the main way to access data used by blind people. http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/H44 
+
+**2.1.1** ? or H1 can't be clicked with Keyboard, and link doesn't move focus on Help paragraph. Once the help link will be operable, the help paragraph should have an id, so that the link can bring focus on it.
+Metrics menu, can't be accessed (opened, closed or checkbox inside)
+
+**2.4.6** This is not a vital question but headings are not correctly nested
+
+##Export funcion
+This function is in many widgets. 
+**1.1.1** Alternative missing, _TITLES are used, ALT are required on icons
+**2.1.1** No access with keyboard
+**1.4.3**  Contrast of red on gray is not valid, a substitution could be #991E16 on #D9D9D9
 
