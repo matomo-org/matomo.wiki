@@ -58,14 +58,19 @@ Dashboard can vary from user to user, installation, widget chosen etc. so we wil
 
 
 ###Main Menu
-**1.3.1** Menu elements are not marked correctly	
+**1.3.1** Menu elements are not marked correctly
+
 **2.1.1.** It can't be correctly used with the keyboard
+
 **2.4.7** Focus visible
+
 **4.1.2** menu and site selector must be WAI-ARIAzed
 
 ###Site selector
 **2.1.1.** It can't be reached by keyboard
+
 **2.4.7** Focus visible
+
 **4.1.2** menu and site selector must be WAI-ARIAzed
 
 ####WAI-ARIA, HTML5 and Menu
@@ -117,6 +122,7 @@ The visibility of segments menu are also not reachable by keyboard.
 
 ###The Information Widget
 **1.4.4** At 1024 and a Zoom+2  this panel is hidden by the ones on its left. Absolute positioning can be a problem when resizing.
+
 **2.1.1.** as usual. Can't be opened nor content used. 
  
 ##Dashboard content: Widgets
@@ -148,7 +154,10 @@ Metrics menu, can't be accessed (opened, closed or checkbox inside)
 
 ##Export funcion
 This function is in many widgets. 
+
 **1.1.1** Alternative missing, _TITLES are used, ALT are required on icons
+
 **2.1.1** No access with keyboard
+
 **1.4.3**  Contrast of red on gray is not valid, a substitution could be #991E16 on #D9D9D9
 
