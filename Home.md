@@ -5,7 +5,7 @@ Piwik is a free web analytics tool that provides you with detailed reports on yo
 
 ## Getting started
 
-1. Download the latest release ([.zip](http://builds.piwik.org/latest.zip), [.tar.gz](http://builds.piwik.org/latest.tar.gz))
+1. Download the latest release ([.zip](http://builds.piwik.org/piwik-latest.zip), [.tar.gz](http://builds.piwik.org/piwik-latest.tar.gz))
 2. [Install Piwik](http://piwik.org/docs/installation/)
 3. Follow the [User Guide](http://piwik.org/user-guide/)
 
@@ -15,10 +15,11 @@ Piwik is a free web analytics tool that provides you with detailed reports on yo
 * Ask a question in our [forums](http://forum.piwik.org)
 * Speak to us in IRC: [irc.freenode.net/#piwik](irc://irc.freenode.net#piwik) ([webchat](http://webchat.freenode.net/?channels=piwik&uio=MTE9NTE3a))
 
-
 ## Piwik for Developers
 
-If you are a developer and want to contribute code or bug fixes to Piwik, please read  the guide [How do I contribute to Piwik core?](http://developer.piwik.org/guides/contributing-to-piwik-core). Our [public roadmap is here](http://piwik.org/roadmap/).
+If you are a developer and want to contribute code or bug fixes to Piwik, please read  the guide [How do I contribute to Piwik core?](http://developer.piwik.org/guides/contributing-to-piwik-core).
+
+Visit [the Piwik Developer Zone](http://developer.piwik.org/): the center of innovation in analytics (learn more about building on top of the open analytics platform).
 
 ### How to submit a pull request
 
@@ -39,3 +40,10 @@ If you are not sure whether your feature can be integrated into Piwik, don't hes
 There are many other ways you can [get involved](http://piwik.org/get-involved/) in Piwik. 
 
 If you speak a language other than English consider helping to translate Piwik in your language. With each new release there are new strings to translate and you can help by registering at [translations.piwik.org](http://translations.piwik.org).
+
+## Learn more
+* [Piwik.org](http://piwik.org): the Homepage of the project.
+* [Feature](http://piwik.org/features/): list of features in Piwik.
+* [Marketplace](http://plugins.piwik.org/): find new plugins to do more with your analytics platform.
+* [Bug bounty program](http://piwik.org/security/): we pay security researchers who find security issues in Piwik.
+* Piwik is [Free Software](http://piwik.org/free-software/).
