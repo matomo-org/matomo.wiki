@@ -1,7 +1,7 @@
 ![Piwik Logo](http://forum.piwik.org/templates/piwik/images/piwik-banner-logo.png)
 
-Piwik is a free web analytics tool that provides you with detailed reports on your website's visitors, your marketing campaigns and much more. Piwik is an **open source** alternative to Google Analytics, available in 
-**45 languages**, and has been downloaded more than **1 million times**!
+Piwik is a free web analytics tool that provides you with detailed reports on your website's visitors, your marketing campaigns and much more. Piwik is a **free/libre** alternative to Google Analytics, available in 
+**53 languages**, and has been downloaded more than **1 million times**!
 
 ## Getting started
 
@@ -18,13 +18,7 @@ Piwik is a free web analytics tool that provides you with detailed reports on yo
 
 ## Piwik for Developers
 
-If you are a developer and want to contribute code or bug fixes to Piwik, please read about our [Development Process](http://piwik.org/participate/development-process/) and [Coding Standards](http://piwik.org/participate/coding-standards/) first. 
-
-In case you want to discuss your idea or feature with us you can subscribe to the [piwik-hackers](http://piwik.org/participate/development-process/#toc-mailing-lists) mailing list.
-
-If you're new to GitHub, learn the basics with our guide: [Contribute to Piwik with Git](http://piwik.org/participate/contributing-with-git/).
-
-In case GitHub goes down, we maintain a backup Git Mirror at: [git.piwik.org](http://git.piwik.org/)
+If you are a developer and want to contribute code or bug fixes to Piwik, please read  the guide [How do I contribute to Piwik core?](http://developer.piwik.org/guides/contributing-to-piwik-core). Our [public roadmap is here](http://piwik.org/roadmap/).
 
 ### How to submit a pull request
 
@@ -42,4 +36,6 @@ If you are not sure whether your feature can be integrated into Piwik, don't hes
 
 ### Other ways to contribute
 
-There are many other ways you can [participate](http://piwik.org/participate/) in Piwik. If you speak a language other than English consider helping to translate Piwik in your language. Piwik is already available in [45 languages](http://piwik.org/translations/), but each release there are new strings to translate and you can help by registering at [translations.piwik.org](http://translations.piwik.org)!
+There are many other ways you can [get involved](http://piwik.org/get-involved/) in Piwik. 
+
+If you speak a language other than English consider helping to translate Piwik in your language. With each new release there are new strings to translate and you can help by registering at [translations.piwik.org](http://translations.piwik.org).
