@@ -1,3 +1,6 @@
+Accessibility improvements are discussed in this issue: [#4167](https://github.com/piwik/piwik/issues/4167)
+
+
 #Introduction
 This analysis has the goal to point WCAG 2 AA level Piwik errors.
 Errors have been automatically checked with www.validatore.it (an Italian AChecker version) and after, the interface has been manually analyzed with Firefox 27 on WinXP PC.
