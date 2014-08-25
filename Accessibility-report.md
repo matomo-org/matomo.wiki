@@ -1,5 +1,7 @@
 #Piwik Accessibility Analysis
 
+Accessibility improvements are discussed in this issue: [#4167](https://github.com/piwik/piwik/issues/4167)
+
 ##Introduction
 
 This evaluation was performed by Chris Hofstader of 3 Mouse technology (3MT) an accessibility consulting firm based in the US. The testing he has performed (so far) ha all been done by hand and only reflects issues encountered by a person with a total vision impairment using a screen reader that delivers information by speech only. the first round of testing (all that's been performed so far) Chris used an Acer convertible PC running Windows 8.1 (all updates installed as of the date of this post) with the free (FLOSS) NVDA screen reader with the Mozilla FireFox browser (also with all updates installed).
