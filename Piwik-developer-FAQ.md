@@ -1,4 +1,4 @@
-** How do I create a new EC2 key/pair for a developer?** 
+### How do I create a new EC2 key/pair for a developer?
 
 1. Go to: https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#KeyPairs:sort=keyFingerprint
 2. Click `Create Key Pair`
