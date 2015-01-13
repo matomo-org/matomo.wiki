@@ -34,7 +34,7 @@ Other user need to enlarge font, zoom so responsive layouts can help, but must b
 
 
 #The Piwik Sign in 
-* [ ] **1.3.1** Any form field must have or an explicitly associated label, of if graphics doesn't allow it, at least a title. This is a must for accessibility also if screen reader in some cases manage absence of them. 
+* [x] **1.3.1** Any form field must have or an explicitly associated label, of if graphics doesn't allow it, at least a title. This is a must for accessibility also if screen reader in some cases manage absence of them. 
 
 	a title="field name"
 	or label for = id must be added (and maybe hidden with right css)
