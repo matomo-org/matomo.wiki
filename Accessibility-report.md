@@ -24,7 +24,7 @@ As there is nothing that needs to be done on this page to achieve basic accessib
 
 When a blind user clicks on the "Visitors" link they encounter the following problems:
 
-*  [ ] At the first heading on the page, one hears "Evolution over the period." Everything following this heading until the heading that says "Report" is inaccessible. Because this object is used on a number of different screens, I've added it to its own section near the end of this report.
+*  [x] At the first heading on the page, one hears "Evolution over the period." Everything following this heading until the heading that says "Report" is inaccessible. Because this object is used on a number of different screens, I've added it to its own section near the end of this report.
 
 Everything else on this page is fine.
 
@@ -71,24 +71,25 @@ Everything else on this page passes.
 
 *  [x] After the "returning Visits" heading, one hears a lot of "clickable" without any labels. There's also no "show simple table" under this  heading.
 
-*  [ ] This is the worst page, accessibility wise, I've encountered so far.
+*  [x] This is the worst page, accessibility wise, I've encountered so far.
 
 ##Visitors/Real Time Map
 
-*  [ ] When I go to this link, I get a "no data for this report" statement and, then, nothing interesting. I don't get enough traffic to always have people online so this may be hard for me to test. I have heard from another blind software engineer, though, that he's using it so it's at least partially accessible and it may be entirely so. I've asked him to do a quick evaluation of the page and will add his comments when I get them.
+*  [x] When I go to this link, I get a "no data for this report" statement and, then, nothing interesting. I don't get enough traffic to always have people online so this may be hard for me to test. I have heard from another blind software engineer, though, that he's using it so it's at least partially accessible and it may be entirely so. I've asked him to do a quick evaluation of the page and will add his comments when I get them.
 
 ##Action/Pages
 
-*  [ ] In the Pages table, the entry for index.html uses a graphic that contains a lot of "noise." Could the alt-text for this graphic be changed to say only, "index" or "index.php" or whatever? This isn't a major problem it's just annoying noise.
+*  [x] In the Pages table, the entry for index.html uses a graphic that contains a lot of "noise." Could the alt-text for this graphic be changed to say only, "index" or "index.php" or whatever? This isn't a major problem it's just annoying noise.
 
 *  [x] In the table, there are things that say "Tag" or "2007" which, when one clicks on them, they get another table. In the Tag" example, it looks like a list of search terms and not "pages" that visitors had gone to. The problem here is that the meaning of "Tag" in a list of URI is ambiguous. What does this mean? What is this information? Could something more descriptive than "Tag" be possible here? I see these things in the URL field and I don't have pages with these names on my site.
   * Tooltip added in https://github.com/piwik/piwik/commit/c2446bb843a234945a79491463bac00997b3844b
 
 ##Actions/Entry Pages
 
-*  [ ] This page seems entirely accessible with the exception of the strange entries in the table with names like "Tag" and "2007."
+*  [x] This page seems entirely accessible with the exception of the strange entries in the table with names like "Tag" and "2007."
+  * Added tooltip on each Row in report table
 
-*  [ ] I think this applies to a lot of the tables that look like this one, sometimes, I hear "/index" but not on the first time I encounter it. There's probably some sort of transient graphic popping up. This is an accessibility problem that I don't know how to solve so someone should look up remediating such online somewhere.
+*  [x] I think this applies to a lot of the tables that look like this one, sometimes, I hear "/index" but not on the first time I encounter it. There's probably some sort of transient graphic popping up. This is an accessibility problem that I don't know how to solve so someone should look up remediating such online somewhere.
 
 Actions/Exit Pages
 
@@ -114,31 +115,31 @@ Page Titles
 
 *  [ ] Like the "Evolution over Period" thing on "Visitors/Overview" it is not accessible on this page either. It would be helpful if, in settings, one could select "tables" or "graphics" and have a text HTML table for this information instead.
 
-* [ ]  Otherwise, it's accessible with some of the same issues listed above (two links that say "show table with more metrics" should be more descriptive so one can know the difference).
+* [x]  Otherwise, it's accessible with some of the same issues listed above (two links that say "show table with more metrics" should be more descriptive so one can know the difference).
 
 ##Referrers/Search Engines and Keywords
 
-* [ ]  Seems similar to other pages with tables. Same repeated link text but, generally, accessible.
+* [x]  Seems similar to other pages with tables. Same repeated link text but, generally, accessible.
 
 ##Referrers/Web Sites & Social
 
 * [ ]  Seems similar to other pages with tables. Same repeated link text but, generally, accessible.
 
-* [ ]  Using NVDA with FireFox on Windows 8.1, the table for "Social Networks" cannot be found. I've seen it before but cannot remember with which screen reader. NVDA is pretty good on being standards compliant so maybe something small but weird changed in the Piwik code?
+* [x]  Using NVDA with FireFox on Windows 8.1, the table for "Social Networks" cannot be found. I've seen it before but cannot remember with which screen reader. NVDA is pretty good on being standards compliant so maybe something small but weird changed in the Piwik code?
 
 ##Referrers/Campaigns
 
-* [ ]  I haven't tested this feature yet.
+* [x]  I haven't tested this feature yet.
 
 ##Goals
 
-* [ ]  I haven't tested this yet.
+* [x]  I haven't tested this yet.
 
 ##Settings
 
-* [ ] The "report to load by default" uses HTML tables for formatting in a non-standard manner. The result is that the radio buttons are separated from their labels, making it difficult to know what radio button one is selecting. A radio button group can be made accessible quite easily and you can find how to do that on numerous web sites.
+* [x] The "report to load by default" uses HTML tables for formatting in a non-standard manner. The result is that the radio buttons are separated from their labels, making it difficult to know what radio button one is selecting. A radio button group can be made accessible quite easily and you can find how to do that on numerous web sites.
 
-* [ ]  Selecting a radio button, using NVDA Windows 8.1 did not work using the standard keystrokes for. This is likely an artifact of using a peculiar radio button group as well. [Oddly, this is easy to do with VoiceOver on Macintosh but, for specificsI'll post if anyone cares, I stopped testing with Mac as there were too many bugs in the combination of VoiceOver and Safari that are not present in NVDA/FireFox]
+* [ ]  Selecting a radio button, using NVDA Windows 8.1 did not work using the standard keystrokes for. This is likely an artifact of using a peculiar radio button group as well. [Oddly, this is easy to do with VoiceOver on Macintosh but, for specifics I'll post if anyone cares, I stopped testing with Mac as there were too many bugs in the combination of VoiceOver and Safari that are not present in NVDA/FireFox]
 
 *  [ ] Put a heading, perhaps "Default Report" above the default dates so one can easily jump passed the User stuff that I never change.
 
