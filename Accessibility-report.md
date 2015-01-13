@@ -14,7 +14,7 @@ When he gets the time, Chris will run some automated tests against the Piwik int
 
 When a user logs into Piwik by typing a URL into the address bar in a browser they find themselves on this page.
 
-* [ ] Based in guidelines for basic accessibility, this page passes fully with no changes.
+* [x] Based in guidelines for basic accessibility, this page passes fully with no changes.
 
 ###Suggestions
 
@@ -30,7 +30,7 @@ Everything else on this page is fine.
 
 ##Visitors/Visitor Log
 
-*  [ ] I found one minor accessibility bug on this page. At the bottom of the page, after the table, I hear "clickable 20" an item without a label. This says "20" but I don't know "20" of what? Learning the Piwik interface further as I tested other pages, I learned this meant how many items to display in the table. This should have a label attached like "Items to show" like on Amazon. If the label would make it look funky, you can use html to only allow text browsers and screen readers to see it.
+*  [x] I found one minor accessibility bug on this page. At the bottom of the page, after the table, I hear "clickable 20" an item without a label. This says "20" but I don't know "20" of what? Learning the Piwik interface further as I tested other pages, I learned this meant how many items to display in the table. This should have a label attached like "Items to show" like on Amazon. If the label would make it look funky, you can use html to only allow text browsers and screen readers to see it.
 
 Otherwise, this page is good.
 
@@ -40,36 +40,36 @@ Note: Chris doesn't exactly understand what the things on this page so he may mi
 
 ##Visitors/Settings
 
-*  [ ] Right after the  "Browser Families" one hears "link" followed by "clickable" and these seem to do nothing at all.
+*  [x] Right after the  "Browser Families" one hears "link" followed by "clickable" and these seem to do nothing at all.
 
 Everything else on this page is accessible.
 
 
 ##Visitors/Locations & Provider
 
-*  [ ] Right after the Heading "Visitor Map" a screen reader continuously hears, "clickable graphic" (I didn't wait for it to stop talking but it said this no fewer than 20 times). These graphics should have alt-text tags added to them saying what they are a graphic showing. Again, if this is a purely visual feature and these clickables do nothing that cannot be done through some other part of the Piwik interface, the HTML5 sections thing could work to just make this "invisible" to screen readers so users of such don't need to encounter such a noisy element on the site. If, however, these clickables provide a route to a feature that cannot be reached otherwise, you'll need to add the alt-text tags.
+*  [x] Right after the Heading "Visitor Map" a screen reader continuously hears, "clickable graphic" (I didn't wait for it to stop talking but it said this no fewer than 20 times). These graphics should have alt-text tags added to them saying what they are a graphic showing. Again, if this is a purely visual feature and these clickables do nothing that cannot be done through some other part of the Piwik interface, the HTML5 sections thing could work to just make this "invisible" to screen readers so users of such don't need to encounter such a noisy element on the site. If, however, these clickables provide a route to a feature that cannot be reached otherwise, you'll need to add the alt-text tags.
 
-*  [ ] After the tables, I hear a number (5) after the data tables that says they are clickable. As above, I'll assume that this means how many items to display in the table. Adding a tag that says, "Items to Show in table" before the integer would be really helpful.
+*  [x] After the tables, I hear a number (5) after the data tables that says they are clickable. As above, I'll assume that this means how many items to display in the table. Adding a tag that says, "Items to Show in table" before the integer would be really helpful.
 
-*  [ ] After the tables on this page, there are two links that say "display a table with more metrics." Unfortunately, it provides no way for a screen reader user to know which of the two links does what. More descriptive alt-text on these links would be great.
+*  [x] After the tables on this page, there are two links that say "display a table with more metrics." Unfortunately, it provides no way for a screen reader user to know which of the two links does what. More descriptive alt-text on these links would be great.
 
 Everything else on this page passes.
 
 ##Visitors/Time
 
-* [ ] After heading, "Visits Per Local Time has the same blank link and clickable after the heading that says nothing other than "link" and "clickable."
+* [x] After heading, "Visits Per Local Time has the same blank link and clickable after the heading that says nothing other than "link" and "clickable."
 
-*  [ ] Visitors Per Server Time also has the unlabeled link and clickable.
+*  [x] Visitors Per Server Time also has the unlabeled link and clickable.
 
-*  [ ] I couldn't find any data tables on this page. There are links to display simple tables and tables with more metrics but no tables at all. Is this by design?
+*  [x] I couldn't find any data tables on this page. There are links to display simple tables and tables with more metrics but no tables at all. Is this by design?
 
-*  [ ] The simple tables are entirely accessible. Is there a way that someone could choose them by default as this would fix the strangeness of finding headings with no useful information after them.
+*  [x] The simple tables are entirely accessible. Is there a way that someone could choose them by default as this would fix the strangeness of finding headings with no useful information after them.
 
 ##Visitors/Engagement
 
  *  [ ] This page, like the prior one, seems to display data in graphics and a screen reader user gets no useful data until he requests a simple table. Again, if this could be a setting, "always display simple tables" or something like that, the problem could be worked around easily.
 
-*  [ ] After the "returning Visits" heading, one hears a lot of "clickable" without any labels. There's also no "show simple table" under this  heading.
+*  [x] After the "returning Visits" heading, one hears a lot of "clickable" without any labels. There's also no "show simple table" under this  heading.
 
 *  [ ] This is the worst page, accessibility wise, I've encountered so far.
 
@@ -81,7 +81,8 @@ Everything else on this page passes.
 
 *  [ ] In the Pages table, the entry for index.html uses a graphic that contains a lot of "noise." Could the alt-text for this graphic be changed to say only, "index" or "index.php" or whatever? This isn't a major problem it's just annoying noise.
 
-*  [ ] In the table, there are things that say "Tag" or "2007" which, when one clicks on them, they get another table. In the Tag" example, it looks like a list of search terms and not "pages" that visitors had gone to. The problem here is that the meaning of "Tag" in a list of URI is ambiguous. What does this mean? What is this information? Could something more descriptive than "Tag" be possible here? I see these things in the URL field and I don't have pages with these names on my site.
+*  [x] In the table, there are things that say "Tag" or "2007" which, when one clicks on them, they get another table. In the Tag" example, it looks like a list of search terms and not "pages" that visitors had gone to. The problem here is that the meaning of "Tag" in a list of URI is ambiguous. What does this mean? What is this information? Could something more descriptive than "Tag" be possible here? I see these things in the URL field and I don't have pages with these names on my site.
+  * Tooltip added in https://github.com/piwik/piwik/commit/c2446bb843a234945a79491463bac00997b3844b
 
 ##Actions/Entry Pages
 
@@ -89,25 +90,25 @@ Everything else on this page passes.
 
 *  [ ] I think this applies to a lot of the tables that look like this one, sometimes, I hear "/index" but not on the first time I encounter it. There's probably some sort of transient graphic popping up. This is an accessibility problem that I don't know how to solve so someone should look up remediating such online somewhere.
 
-##Actions/Exit Pages
+Actions/Exit Pages
 
-*  [ ] This has the same problems and successes of the other "Actions" men items.
+*  This has the same problems and successes of the other "Actions" men items.
 
-## Page Titles
+Page Titles
 
-*  [ ] Same as the other Actions menu items.
+*  Same as the other Actions menu items.
 
 ## Site Search
 
-*  [ ] This seemed to be as accessible as any of the other Actions pages. However, I get very few site searches so some of the would be tables just say that there's no data for the report. Someone with more data should give this a try.
+*  [x] This seemed to be as accessible as any of the other Actions pages. However, I get very few site searches so some of the would be tables just say that there's no data for the report. Someone with more data should give this a try.
 
 ##Actions/Outlinks
 
-*  [ ] Same as rest of "Actions" menu.
+*  [x] Same as rest of "Actions" menu.
 
 ##Actions/Downloads
 
-*  [ ] As I have nothing a person can download from my site, I'll skip this page as I have no data to look at.
+*  [x] As I have nothing a person can download from my site, I'll skip this page as I have no data to look at.
 
 ##Referrers/Overview
 
