@@ -34,10 +34,11 @@ Other user need to enlarge font, zoom so responsive layouts can help, but must b
 
 
 #The Piwik Sign in 
-* [x] **1.3.1** Any form field must have or an explicitly associated label, of if graphics doesn't allow it, at least a title. This is a must for accessibility also if screen reader in some cases manage absence of them. 
-
+* [ ] **1.3.1** Any form field must have or an explicitly associated label, of if graphics doesn't allow it, at least a title. This is a must for accessibility also if screen reader in some cases manage absence of them. 
+```
 	a title="field name"
 	or label for = id must be added (and maybe hidden with right css)
+```
 
 * [ ] **3.1.1** Absence of page language definition. This is also important because Piwik is multi-language and changing language interface (after login), doesn't correspond to correct markup change in HTML element. This can be important for screen reader that in languages different from English. **Must be fixed in the whole application**.
 
