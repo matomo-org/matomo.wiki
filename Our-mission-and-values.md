@@ -8,6 +8,6 @@
 2. Kaizen
 3. Freedom
 4. Transparency
-5. Control of data
+5. Data ownershipp
 6. Privacy
 7. Independence
