@@ -11,8 +11,6 @@
 1. Privacy
 1. Kaizen (改善): continuous improvement 
 
-Feedback: 
-* mention versatility, flexibility in "Openness"
-* mention Security in "Transparency" 
-* privacy missing from mission
-* remove "Independence"? maybe more suited for Piwik PRO only?
+# Discussing the Piwik mission and values
+
+Feel free to post your feedback in this issue: https://github.com/piwik/piwik/issues/8518 (Request For Comment)
