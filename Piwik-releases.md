@@ -4,6 +4,12 @@ Lifetime is calculated as the difference in days between the version release and
 
 No security updates or feature backports are available to previous point releases.
 
+## Long term support (LTS)
+
+There is ongoing discussion (started at the Piwik Meetup in Berlin) about bringing LTS support to Piwik. If you'd like to participate [please do so in the forums](http://forum.piwik.org/read.php?15,128804).
+
+## Release dates and lifetime
+
 | Piwik version	|Release date|	Lifetime (days)|
 |:-------------:|:---------:|:---:|
 |Piwik	2.14	|2015-07-08|	-|
