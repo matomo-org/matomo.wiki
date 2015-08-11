@@ -8,7 +8,9 @@ No security updates or feature backports are available to previous point release
 
 There is ongoing discussion (started at the Piwik Meetup in Berlin) about bringing LTS support to Piwik. If you'd like to participate [please do so in the forums](http://forum.piwik.org/read.php?15,128804).
 
-## Release dates and lifetime
+## Current release dates and lifetime
+
+Piwik 3.0 is scheduled to be released [at the end of 2015](http://piwik.org/roadmap/).
 
 | Piwik version	|Release date|	Lifetime (days)|
 |:-------------:|:---------:|:---:|
