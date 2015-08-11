@@ -30,6 +30,8 @@ Piwik 3.0 is scheduled to be released [at the end of 2015](http://piwik.org/road
 |Piwik	2.1	|2014-03-04|	44|
 |Piwik	2.0	|2013-12-17|	77|
 
+The average release lifetime was 40,57 days.
+
 ## Useful links
 * http://piwik.org/changelog/
 * http://developer.piwik.org/changelog
