@@ -10,7 +10,7 @@ There is ongoing discussion (started at the Piwik Meetup in Berlin) about bringi
 
 ## Current release dates and lifetime
 
-Piwik 3.0 is scheduled to be released [at the end of 2015](http://piwik.org/roadmap/).
+Piwik 3.0 is scheduled to be released [in early 2016](http://piwik.org/roadmap/).
 
 | Piwik version	|Release date|	Lifetime (days)|
 |:-------------:|:---------:|:---:|
