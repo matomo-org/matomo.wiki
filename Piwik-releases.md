@@ -14,7 +14,8 @@ Piwik 3.0 is scheduled to be released [in early 2016](http://piwik.org/roadmap/)
 
 | Piwik version	|Release date|	Lifetime (days)|
 |:-------------:|:---------:|:---:|
-|Piwik	2.14	|2015-07-08|	-|
+|Piwik	2.15	|2015-10-22|	-|
+|Piwik	2.14	|2015-07-08|	76|
 |Piwik	2.13	|2015-04-30|	69|
 |Piwik	2.12	|2015-03-22|	39|
 |Piwik	2.11	|2015-02-16|	34|
@@ -29,8 +30,6 @@ Piwik 3.0 is scheduled to be released [in early 2016](http://piwik.org/roadmap/)
 |Piwik	2.2	|2014-04-17|	39|
 |Piwik	2.1	|2014-03-04|	44|
 |Piwik	2.0	|2013-12-17|	77|
-
-The average release lifetime was 40,57 days.
 
 ## Useful links
 * http://piwik.org/changelog/
