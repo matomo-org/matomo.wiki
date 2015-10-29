@@ -1,11 +1,11 @@
 Accessibility improvements are discussed in this issue: [#4167](https://github.com/piwik/piwik/issues/4167)
 
 
-#Introduction
+# Introduction
 This analysis has the goal to point WCAG 2 AA level Piwik errors.
 Errors have been automatically checked with www.validatore.it (an Italian AChecker version) and after, the interface has been manually analyzed with Firefox 27 on WinXP PC.
 
-The target of analysis is Piwik 2.1.1-b3 cloned by Github master branch. The task is about [development ticket 4167](http://dev.piwik.org/trac/ticket/4167)
+The target of analysis is Piwik 2.15.0 as seen on [Demo Website](http://demo.piwik.org). The task is about [development ticket 4167](http://dev.piwik.org/trac/ticket/4167)
 
 This document structure tries to replicate the Evaluation report written by Matthieu Aubry and based on Chris Hofstader blind user test with NVDA Win 8.1 and Firefox https://github.com/piwik/piwik/wiki/Accessibility-report.
 
@@ -17,7 +17,7 @@ As a general requirement an accessible page must be *Compatible* so its code mus
 This means that an accessible application, must have all valid pages. For an application, using elements that come from external plugins, means that all of them have to follow a quality check or a production guide-line conformance, they can't just *work*.
 This could mean a rigid quality (accessibility) testing and releasing, at least of *official* plug-ins.
 
-##Accessibility of data visualization and interfaces
+## Accessibility of data visualization and interfaces
 Piwik is a tool to collect analyze and show data. Showing data is related with accessibility problems. Because people has different limits in view some kind of things.
 Visually impaired people are not only blind, they cold not distinguish color, see text too small and many other issues. So color alone must me not be the only way to convey information (like "I'm a link" or blu bar represents Explorer users, red Firefox  etc.).
 
@@ -32,52 +32,32 @@ Other user need to enlarge font, zoom so responsive layouts can help, but must b
 
 *Easy interfaces and easy solutions have to be preferred, with the right scripting and behaviors they could be more graceful than complex ones.*
 
-
-#The Piwik Sign in 
-* [ ] **1.3.1** Any form field must have or an explicitly associated label, of if graphics doesn't allow it, at least a title. This is a must for accessibility also if screen reader in some cases manage absence of them. 
-```
-	a title="field name"
-	or label for = id must be added (and maybe hidden with right css)
-```
-
-* [ ] **3.1.1** Absence of page language definition. This is also important because Piwik is multi-language and changing language interface (after login), doesn't correspond to correct markup change in HTML element. This can be important for screen reader that in languages different from English. **Must be fixed in the whole application**.
-
-	lang="lang-code" must be added in HTML opening
-
-
 #Dashboard
 Dashboard can vary from user to user, installation, widget chosen etc. so we will analyze single elements of interface.
 
-##Menu
+## Menu
 
-###Admin and User Menu
-* [ ] **1.4.3** Contrast of blue links #1E93D1 in menu in default theme are not sufficient. A #166E9D can be a valid alternative.
+### Admin and User Menu
 
-* [ ] **1.3.1** Menu elements are not marked correctly, they must be list elements H48 Technique (http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/H48 ). 
-
-* [ ] **2.1.1.** Language selector can't be operated with keyboard. Seen the hidden `<select>` of languages could be but is hidden, and the visible language menu is used for autocomplete which is disabled. A simple solution could be to restore defaults.
+* [ ] **2.1.1.** Language selector can't be operated with keyboard. Seen the hidden `<select>` of languages could be but is hidden, and the visible language menu is used for autocomplete which is disabled. A simple solution could be to restore defaults or using a WAI-ARIA roles menu.
 
 * [ ] **2.4.1** Bypass blocks a menu is a repetitive element on pages, usually after choosing an item, a user needs to access content on linked page. So a way to skip menu is required. 
 
 * [ ] **2.4.7** Focus visible: when tabbing between elements (or passing hover with mouse) focus is slightly or not visible. Browser default  when tabbing is barely sufficient, and there are many techniques to improve it. http://webaim.org/ has a good one to do so via a simple script. The same site has also a non obtrusive way to give a solution to point **2.4.1**.
 
 ###Main Menu
-* [ ] **1.3.1** Menu elements are not marked correctly
-
-* [ ] **2.1.1.** It can't be correctly used with the keyboard
 
 * [ ] **2.4.7** Focus visible
-
 * [ ] **4.1.2** menu and site selector must be WAI-ARIAzed
 
-###Site selector
+### Site selector
+
 * [ ] **2.1.1.** It can't be reached by keyboard
-
 * [ ] **2.4.7** Focus visible
-
 * [ ] **4.1.2** menu and site selector must be WAI-ARIAzed
 
-####WAI-ARIA, HTML5 and Menu
+#### WAI-ARIA, HTML5 and Menu
+
 Seen Piwik uses HTML5, menu items should be also included in correct elements. 
 `<header>` for the part containing the menu and `<nav>` is for main navigation.
 
@@ -89,7 +69,7 @@ For HTML5 pages, WAI-ARIA can be used to improve future accessibility and intera
 * http://adobe-accessibility.github.io/Accessible-Mega-Menu/
 * http://www.marcozehe.de/2013/02/02/advanced-aria-tip-1-tabs-in-web-apps/
 
-##Controls
+## Controls
 
 ###The Calendar Control
 (**js bug?** 1.4.4 Resizing text (CTRL++) makes this control overlap first widget in Dashboard. Sometimes the javascript isn't loaded correctly, so this control content is mixed with the underlying one. This may be a bug: doesn't always happen - WIN XP & FF 27)
@@ -103,17 +83,20 @@ For example prev and next month, are link made by an empty span. this means a bl
 * [ ] **2.4.3 and also Usability  note** Meaningful sequence.
 To use the calendar and choose different periods, you first have to click on right the radios to choose (week, month etc.) and after on the left to choose the period. In countries where writing is from left to right, the sequence of actions must be from left to right. So radios should be put on the left of the calendar or date combos. This is also an accessibility requirement. 
 
-###The Segment Control
+### The Segment Control
+
 * [ ] **2.1.1.** It can't be reached opened or closed with keyboard. This is true also for its content.
 
 This control has also many problems in visualization of the "Add sequence" window. At small resolutions (1024px wide) is over boarding. Select list of segments can be opened, read and closed, but no element can be selected.
 The visibility of segments menu are also not reachable by keyboard.
 
-###The Widget Control
+### The Widget Control
+
 * [ ] **2.1.1.** Same as all previous control. Can't be opened, closed, and content is not selectable with just keyboard.
 
 * [ ] **2.4.3** Sub-menus (in code) are far from the item that's been chosen. There is a list for firs level items, and after another list. Sub-menus must be nested.
 
+```
 	<ul>
 		<li class="selected">item
 			<ul>
@@ -122,14 +105,16 @@ The visibility of segments menu are also not reachable by keyboard.
 			</ul>
 		</li>
 		<li>item...
+```
 
+### The Information Widget
 
-###The Information Widget
 * [ ] **1.4.4** At 1024 and a Zoom+2  this panel is hidden by the ones on its left. Absolute positioning can be a problem when resizing.
 
 * [ ] **2.1.1.** as usual. Can't be opened nor content used. 
  
-##Dashboard content: Widgets
+## Dashboard content: Widgets
+
 *Before fixing accessibility of widgets, is importaznt to consider if it is worth the effort: same information of widgets is present in corresponding pages. Maybe fixing page accessibility could be enough, at list in the beginning of accessifying process*
 
 HTML5 gives attributes to define page regions, using them helps to satisfy forward compatibility. It could help also  use `<main> <header>` and `<footer>` elements to structure page. This is true form dashboard page, but also for all the other ones. 
@@ -139,7 +124,6 @@ In general, widgets have common elements, like title, buttons to refresh, minimi
 
 * [ ] **Widgets have the option to rearrange them with drag'n'drop, also if this can be "accessified" this is not a Piwik core function so it can be ignored.**
 
-
 * [ ] **1.1.1** Alternatives on buttons must be put first of all in ALT attribute, not on TITLE. **Important** If an image is the icon of a text that immediately follows the icon, the ALT text should be empty (we refer for example to browser table)
 
 * [ ] **2.1.1** like  many parts of Piwik, content is hardly operable with keyboard (minimize, refresh but also export, show rows drop-down etc.) especially those who appear only on mouse over. Without mouse, they are not visible!
@@ -147,7 +131,6 @@ In general, widgets have common elements, like title, buttons to refresh, minimi
 ...
 
 #Visitors
-* [ ] **1.1.1** Alternative missing on "?" (help icon on H1): a title like "help" could solve. If you can't see, you don't know that clicking on title opens an help. Annotation icon, that appears under graph has the same problem.
 
 * [ ] **1.3.1** menu check-box are non explicitly associated. See this is an option useful only to blind user. The solution can be postponed, seen it has effect on graph which is not the main way to access data used by blind people. http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/H44 
 
@@ -179,37 +162,38 @@ As usual the most relevant error is:
 
 This control is issued in Chris' analysis at https://github.com/piwik/piwik/wiki/Accessibility-report#visitorsvisitor-log
 
-##Visitors/Visitor Log
+## Visitors/Visitor Log
+
 * [ ] **1.1.1** ALT on icons in visitors column, no alt on footer icon "View detailed visitor log"
 
 * [ ] **1.4.1** Link can be distinguished from simple text only because of their color. An underline is needed at least for links that are in content. Menus, or so don't need underline
 
-* [ ] **1.4.3** Contrast blue / gray #1E93D1 / #F2F2F2 of links
-
 * [ ] **2.1.1** No access with keyboard on NEXT list link, under table and on "View detailed visitor log" in the footer. Same happens to limitSelection select, but said once forever in previous paragraph (Rows to display (select))
 
-##Visitors/Custom Variables
-* [ ] **1.1.1** ALT on sort arrow is absent. There is also no alternative that indicates by which column the table is sorted. Must have an alternative both the state and the command. Can't percept data that appear only with mouse over (percentage)
+## Visitors/Custom Variables
 
-* [ ] **1.3.1** no label for search field under table
+* [ ] **1.1.1** ALT on sort arrow is absent. There is also no alternative that indicates by which column the table is sorted. Must have an alternative both the state and the command. Can't percept data that appear only with mouse over (percentage)
 
 * [ ] **2.1.1** Can't open rows, row evolution or sort with just keyboard. If you "mouseover" a row than the keyboard can reach visible command (live row evolution) **This problem affects all data tables, so data analysis could be very poor.**
 ###DataTableFooterWrap
 This footer like others is not accessible with keyboard, command have no ALT text. This is true both for visualization icons on the left and Table configuration icon.
 
-##Visitors/settings
+## Visitors/Devices
+
 This section looks like the Dashboard home page, as previously said, widgets, widget headings, and widget footer have many problems already described.
 Just one note: icons in these widgets (browser, plugin,  system,...) for the very first time, have both ALT and TITLE attribute. This is maybe the most correct and compatible way to add alternative text.
 
 Seen all the other pages present the same kind of widgets, further analysis is useless.
 
-#Actions
+# Actions
+
 Pages table had been covered by previous table analysis. 
 *In this specific case, table rows should have a [+] sign to open row data. In our installation we didn't have the choice to see if it was working with keyboard, but we assume that it still is not working as it happened in previews Piwik releases.*
 
 Transitions, Overlay and Evolution are functions that can be considered "advanced" and more difficult to fix. We'll avoid to analyze them in this document.
 
-#Accessibility admin
+# Administration's accessibility
+
 This analysis is focused only on users accessibility just because users are more than admins!
 But a Piwik admin can also be a disabled people so at least must be fixed users and site management.
 We will not analyze user and admin sections deeply but, we suggest to fix
@@ -218,8 +202,6 @@ We will not analyze user and admin sections deeply but, we suggest to fix
 * User management
 * General settings
 
-where labels are missing or are not always explicitly associated, some colors in highlighted text or notes are color on color (ex. blu on light blue) but more important  command like Edit or Delete are non accessible
-
-
+where labels are missing or are not always explicitly associated, some colors in highlighted text or notes are color on color (ex. blu on light blue) but more important  command like Edit or Delete are non accessible.
 
 
