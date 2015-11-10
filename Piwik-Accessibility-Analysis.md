@@ -47,8 +47,8 @@ Dashboard can vary from user to user, installation, widget chosen etc. so we wil
 
 ###Main Menu
 
-* [ ] **2.4.7** Focus visible
-* [ ] **4.1.2** menu and site selector must be WAI-ARIAzed
+* ~~[ ] **2.4.7** Focus visible~~ PR #9193
+* ~~[ ] **4.1.2** menu and site selector must be WAI-ARIAzed~~ Merged PR #9149
 
 ### Site selector
 
