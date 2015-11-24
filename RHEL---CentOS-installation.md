@@ -30,6 +30,8 @@ Avoid slow SSH connections caused by GSSAPI authentication. In **/etc/ssh/sshd_c
 
 * Install the Apache web server, MySQL database server, PHP5 and recommended extensions:
  
+**Note** consider installing PHP 5.6 as it has important bug fixes related to memory management and performance which greatly improves Piwik's stability.
+
 `yum install httpd mysql-server php php-mysql php-mbstring php5-curl php5-gd php5-cli php5-geoip php-pdo php-xml -y`
 
 * Start the web and MySQL servers:
