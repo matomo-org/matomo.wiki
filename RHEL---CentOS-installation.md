@@ -22,7 +22,7 @@ Avoid slow SSH connections caused by GSSAPI authentication. In **/etc/ssh/sshd_c
 
 `yum install wget unzip`
 
-# Piwik installation requirements (Apache web server, MySQL, PHP)
+# Installing the rest of the required LAMP environment (Apache web server, MySQL, PHP)
 
 * Install the Apache web server, MySQL database server, PHP5 and recommended extensions:
  
