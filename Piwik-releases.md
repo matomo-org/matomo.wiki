@@ -14,7 +14,8 @@ Piwik 3.0 is scheduled to be released [in 2016](http://piwik.org/roadmap/).
 
 | Piwik version	|Release date| EOL |	Lifetime (days)|
 |:-------------:|:---------:|:--:|:---:|
-|Piwik	2.15	|2015-10-22| Oct. 2016 |	-|
+|Piwik	2.16	|2015-10-22| [See LTS blog post announcement](https://piwik.org/?p=21183) |	-|
+|Piwik	2.15	|2015-10-22| |	-|
 |Piwik	2.14	|2015-07-08||	76|
 |Piwik	2.13	|2015-04-30||	69|
 |Piwik	2.12	|2015-03-22||	39|
