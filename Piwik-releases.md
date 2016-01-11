@@ -6,7 +6,7 @@ No security updates or feature backports are available to previous point release
 
 ## Long term support (LTS)
 
-There is ongoing discussion (started at the Piwik Meetup in Berlin) about bringing LTS support to Piwik. This [has now been announced](https://github.com/piwik/piwik/issues/8546). If you'd like to participate please do so [in the bug report](https://github.com/piwik/piwik/issues/8546) or [in the forums](http://forum.piwik.org/read.php?15,128804).
+There is ongoing discussion (started at the Piwik Meetup in Berlin) about bringing LTS support to Piwik. This [has now been announced](http://piwik.org/blog/2016/01/announcing-long-term-support-in-piwik-2-the-analytics-platform-for-your-mission-critical-projects/). If you'd like to participate please do so [in the bug report](https://github.com/piwik/piwik/issues/8546) or [in the forums](http://forum.piwik.org/t/announcing-long-term-support-in-piwik-2-the-analytics-platform-for-your-mission-critical-projects/17554).
 
 ## Current release dates and lifetime
 
