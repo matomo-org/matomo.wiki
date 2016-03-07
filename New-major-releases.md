@@ -1,0 +1,22 @@
+Short guide on what to do when working on a new major release
+
+## When starting to work on it
+ 
+### Piwik
+* Create a new branch that follows our standard, eg `4_X` if new major release is going to be `4`.
+* Create new release channels to give users the options to stay on Piwik 3 or Piwik 3 beta in `plugins/CoreUpdater/ReleaseChannel/` 
+
+### api.piwik.org
+
+* In config add new release channels for this version. For example when new major release is `4` as in `4.0.0` we need to add `latest_4x` and `latest_4x_beta` release channels. We only need to add them for now, they can point to the same files as `latest_beta` and `latest_stable` for now. The Marketplace will use these release channels to check for latest available versions.
+
+### demo.piwik.org
+
+* If new major release will be `4`, create demo4.piwik.org and make it checkout the newly created `4_X` branch regularly
+
+## When releasing a first beta
+
+## When releasing a first RC
+* Merge `4_X` into master??
+
+## When releasing
