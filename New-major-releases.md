@@ -3,7 +3,7 @@ Short guide on what to do when working on a new major release
 ## When starting to work on it
  
 ### Piwik
-* Create a new branch that follows our standard, eg `4_X` if new major release is going to be `4`.
+* Create a new branch that follows our standard, eg `4.x-dev` if next new major release will be `4`.
 * Create new release channels to give users the options to stay on Piwik 3 or Piwik 3 beta in `plugins/CoreUpdater/ReleaseChannel/` 
 
 ### api.piwik.org
@@ -12,11 +12,11 @@ Short guide on what to do when working on a new major release
 
 ### demo.piwik.org
 
-* If new major release will be `4`, create demo4.piwik.org and make it checkout the newly created `4_X` branch regularly
+* If new major release will be `4`, create demo4.piwik.org and make it checkout the newly created `4.x-dev` branch regularly
 
 ## When releasing a first beta
 
 ## When releasing a first RC
-* Merge `4_X` into master??
+* Merge `3.x-dev` into master??
 
 ## When releasing
