@@ -16,6 +16,11 @@ Short guide on what to do when working on a new major release
 
 ## When releasing a first beta
 
+### developer.piwik.org
+
+* Follow steps as described in README.md: https://github.com/piwik/developer-documentation/blob/master/README.md
+* Start documenting new APIs and migration guide
+
 ## When releasing a first RC
 * Merge `3.x-dev` into master??
 
