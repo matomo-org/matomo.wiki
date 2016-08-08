@@ -21,6 +21,10 @@ Short guide on what to do when working on a new major release
 * Follow steps as described in README.md: https://github.com/piwik/developer-documentation/blob/master/README.md
 * Start documenting new APIs and migration guide
 
+### plugins.piwik.org
+
+* Increase latest major version in config
+
 ## When releasing a first RC
 * Merge `3.x-dev` into master??
 
