@@ -14,7 +14,13 @@ Short guide on what to do when working on a new major release
 
 * If new major release will be `4`, create demo4.piwik.org and make it checkout the newly created `4.x-dev` branch regularly
 
+
+
 ## When releasing a first beta
+
+### piwik-package build script
+
+* [in `scripts/build.sh`](https://github.com/piwik/piwik-package/blob/master/scripts/build-package.sh), edit `CURRENT_LATEST_MAJOR_VERSION` and set it to the new major release eg. `4`
 
 ### developer.piwik.org
 
