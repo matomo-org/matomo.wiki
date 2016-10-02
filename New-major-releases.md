@@ -5,6 +5,8 @@ Short guide on what to do when working on a new major release
 ### Piwik
 * Create a new branch that follows our standard, eg `4.x-dev` if next new major release will be `4`.
 * Create new release channels to give users the options to stay on Piwik 3 or Piwik 3 beta in `plugins/CoreUpdater/ReleaseChannel/` 
+* Update the `notifyWhenPhpVersionIsEOL` method so the notification pushes users to upgrade their PHP version to the latest. Refs https://github.com/piwik/piwik/issues/8847 
+* Update the `getNextRequiredMinimumPHP` so that users not on the minimum required PHP version for the next major Piwik will see a warning in the admin pages
 
 ### api.piwik.org
 
