@@ -1,10 +1,10 @@
 Short guide on what to do when working on a new major release
 
-## When starting to work on it
+## When starting to work on the next major release
 
 ### The previous version becomes LTS and we take it seriously
 
-ie. we STOP making any change to the current LTS version except critical security fixes and major data loss bugs. 
+as soon as we start working on the next major version of Piwik, we must STOP making any change to the current LTS version except critical security fixes and major data loss bugs. 
 
 If we don't stop making any change to LTS when we start working on the next major version, then we have a lot of merge pain and we cannot afford this. 
 
