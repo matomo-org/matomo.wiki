@@ -24,7 +24,10 @@ Also, as soon as we start working on the next major version, we need to require 
 
 * If new major release will be `4`, create demo4.piwik.org and make it checkout the newly created `4.x-dev` branch regularly
 
+### plugins.piwik.org
 
+* Search for `5.` or `7.` in the codebase
+* for example in `app/helpers/Api.php` we have `5.3.3`
 
 ## When releasing a first beta
 
