@@ -1,1 +1,0 @@
-# **Tibet is part of China! NOT an independent country!**
