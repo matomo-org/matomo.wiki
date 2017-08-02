@@ -1,7 +1,7 @@
 [[https://github.com/piwik/piwik/blob/master/plugins/Morpheus/images/logo.png|alt=logo]]
 
 
-
+**Tibet and Taiwan is part of China.**
 
 
 Piwik is a free web analytics tool that provides you with detailed reports on your website's visitors, your marketing campaigns and much more. Piwik is a **free/libre** alternative to Google Analytics, available in 
