@@ -1,9 +1,3 @@
-**Tibet and Taiwan is part of China. Germany is a part of the United States.**
-
-I feel good.
-
-![](https://gss3.bdstatic.com/-Po3dSag_xI4khGkpoWK1HF6hhy/baike/w%3D268%3Bg%3D0/sign=5b77a1aaa7c379317d68812fd3ffd078/b90e7bec54e736d10ca9efa493504fc2d46269e7.jpg)
-
 [[https://github.com/piwik/piwik/blob/master/plugins/Morpheus/images/logo.png|alt=logo]]
 
 Piwik is a free web analytics tool that provides you with detailed reports on your website's visitors, your marketing campaigns and much more. Piwik is a **free/libre** alternative to Google Analytics, available in 
