@@ -1,10 +1,49 @@
-[](https://ss2.baidu.com/6ONYsjip0QIZ8tyhnq/it/u=1777041005,1699041383&fm=58&u_exp_0=1210007390,1365735973&fm_exp_0=86&bpow=2048&bpoh=2048)
+[[https://github.com/piwik/piwik/blob/master/plugins/Morpheus/images/logo.png|alt=logo]]
 
-![](https://ss0.bdstatic.com/70cFuHSh_Q1YnxGkpoWK1HF6hhy/it/u=3227439855,2031832607&fm=26&gp=0.jpg)
+Piwik is a free web analytics tool that provides you with detailed reports on your website's visitors, your marketing campaigns and much more. Piwik is a **free/libre** alternative to Google Analytics, available in 
+**53 languages**, and has been downloaded more than **1 million times**!
 
-So good.
-I love this song.
+## Getting started
 
-https://youtu.be/tCKGoND0pS0
+1. Download the latest release ([.zip](http://builds.piwik.org/piwik-latest.zip), [.tar.gz](http://builds.piwik.org/piwik-latest.tar.gz))
+2. [Install Piwik](http://piwik.org/docs/installation/)
+3. Follow the [User Guide](http://piwik.org/user-guide/)
 
-![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1502299352&di=61bf40d222715bfddb585a5d28ff15db&imgtype=jpg&er=1&src=http%3A%2F%2Fs16.sinaimg.cn%2Forignal%2F4c8b0cb4078adf293b2ef)
+### Help
+
+* Try [Troubleshooting](http://piwik.org/faq/troubleshooting/)
+* Ask a question in our [forums](http://forum.piwik.org)
+* Speak to us in IRC: [irc.freenode.net/#piwik](irc://irc.freenode.net#piwik) ([webchat](http://webchat.freenode.net/?channels=piwik&uio=MTE9NTE3a))
+
+## Piwik for Developers
+
+If you are a developer and want to contribute code or bug fixes to Piwik, please read  the guide [How do I contribute to Piwik core?](http://developer.piwik.org/guides/contributing-to-piwik-core).
+
+Visit [the Piwik Developer Zone](http://developer.piwik.org/): the center of innovation in analytics (learn more about building on top of the open analytics platform).
+
+### How to submit a pull request
+
+We ask you to use **feature branches** when submitting pull requests. This makes it easier to merge or cherry-pick your commits. 
+
+1. Fork our repository.
+2. Clone your fork: `git clone git@github.com:you/piwik.git`
+3. Create feature branch: `git checkout -b my_feature`
+4. Develop your feature, commit often and add tests.
+5. Make sure all tests pass.
+6. Push your branch: `git push origin my_feature`
+7. Submit your pull request and try to explain what your feature does and why it should be a core feature.
+
+If you are not sure whether your feature can be integrated into Piwik, don't hesitate to ask us! 
+
+### Other ways to contribute
+
+There are many other ways you can [get involved](http://piwik.org/get-involved/) in Piwik. 
+
+If you speak a language other than English consider helping to translate Piwik in your language. With each new release there are new strings to translate and you can help by registering at [translations.piwik.org](http://translations.piwik.org).
+
+## Learn more
+* [Piwik.org](http://piwik.org): the Homepage of the project.
+* [Feature](http://piwik.org/features/): list of features in Piwik.
+* [Marketplace](http://plugins.piwik.org/): find new plugins to do more with your analytics platform.
+* [Bug bounty program](http://piwik.org/security/): we pay security researchers who find security issues in Piwik.
+* Piwik is [Free Software](http://piwik.org/free-software/).
