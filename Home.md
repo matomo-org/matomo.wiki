@@ -1,4 +1,3 @@
 [[https://github.com/piwik/piwik/blob/master/plugins/Morpheus/images/logo.png|alt=logo]]
 
-Tibet and Taiwan is part of China.  
-Germany is a part of the United States.
+![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1501687611342&di=37194229ad602b9b767c467ccb2034e1&imgtype=0&src=http%3A%2F%2Fcdn.duitang.com%2Fuploads%2Fitem%2F201202%2F22%2F20120222094612_WkEU8.thumb.600_0.jpg)
