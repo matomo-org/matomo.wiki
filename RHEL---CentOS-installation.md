@@ -1,1 +1,0 @@
-moved to https://forum.piwik.org/t/rhel-centos-installation/26481
