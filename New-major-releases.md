@@ -11,11 +11,13 @@ If we don't stop making any change to LTS when we start working on the next majo
 Also, as soon as we start working on the next major version, we need to require every contributor to create a pull request against both branches, so we don't need to merge branches together which is too painful.
  
 ### Piwik
+
 * Create a new branch that follows our standard, eg `4.x-dev` if next new major release will be `4`.
 * Create new release channels to give users the options to stay on Piwik 3 or Piwik 3 beta in `plugins/CoreUpdater/ReleaseChannel/` 
 * Update the `notifyWhenPhpVersionIsEOL` method so the notification pushes users to upgrade their PHP version to the latest. Refs https://github.com/piwik/piwik/issues/8847 
 * Update the `getNextRequiredMinimumPHP` so that users not on the minimum required PHP version for the next major Piwik will see a warning in the admin pages
 * Travis CI, see what we did for Piwik 3 in https://github.com/piwik/piwik/pull/8452#discussion-diff-35731015L93
+* Create the `PULL_REQUEST_TEMPLATE` similar to https://github.com/matomo-org/matomo/pull/12412/files
 
 ### api.piwik.org
 
