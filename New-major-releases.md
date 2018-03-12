@@ -4,43 +4,43 @@ Short guide on what to do when working on a new major release
 
 ### The previous version becomes LTS and we take it seriously
 
-as soon as we start working on the next major version of Piwik, we must STOP making any change to the current LTS version except critical security fixes and major data loss bugs. 
+as soon as we start working on the next major version of Matomo, we must STOP making any change to the current LTS version except critical security fixes and major data loss bugs. 
 
 If we don't stop making any change to LTS when we start working on the next major version, then we have a lot of merge pain and we cannot afford this. 
 
 Also, as soon as we start working on the next major version, we need to require every contributor to create a pull request against both branches, so we don't need to merge branches together which is too painful.
  
-### Piwik
+### Matomo
 
 * Create a new branch that follows our standard, eg `4.x-dev` if next new major release will be `4`.
-* Create new release channels to give users the options to stay on Piwik 3 or Piwik 3 beta in `plugins/CoreUpdater/ReleaseChannel/` 
-* Update the `notifyWhenPhpVersionIsEOL` method so the notification pushes users to upgrade their PHP version to the latest. Refs https://github.com/piwik/piwik/issues/8847 
-* Update the `getNextRequiredMinimumPHP` so that users not on the minimum required PHP version for the next major Piwik will see a warning in the admin pages
-* Travis CI, see what we did for Piwik 3 in https://github.com/piwik/piwik/pull/8452#discussion-diff-35731015L93
+* Create new release channels to give users the options to stay on Matomo 3 or Matomo 3 beta in `plugins/CoreUpdater/ReleaseChannel/` 
+* Update the `notifyWhenPhpVersionIsEOL` method so the notification pushes users to upgrade their PHP version to the latest. Refs https://github.com/matomo-org/matomo/issues/8847 
+* Update the `getNextRequiredMinimumPHP` so that users not on the minimum required PHP version for the next major Matomo will see a warning in the admin pages
+* Travis CI, see what we did for Matomo 3 in https://github.com/matomo-org/matomo/pull/8452#discussion-diff-35731015L93
 * Create the `PULL_REQUEST_TEMPLATE` similar to https://github.com/matomo-org/matomo/pull/12412/files
 
-### api.piwik.org
+### api.matomo.org
 
 * In config add new release channels for this version. For example when new major release is `4` as in `4.0.0` we need to add `latest_4x` and `latest_4x_beta` release channels. We only need to add them for now, they can point to the same files as `latest_beta` and `latest_stable` for now. The Marketplace will use these release channels to check for latest available versions.
 
-### demo.piwik.org
+### demo.matomo.org
 
-* If new major release will be `4`, create demo4.piwik.org and make it checkout the newly created `4.x-dev` branch regularly
+* If new major release will be `4`, create demo4.matomo.org and make it checkout the newly created `4.x-dev` branch regularly
 
-### plugins.piwik.org
+### plugins.matomo.org
 
 * Search for `5.` or `7.` in the codebase
 * for example in `app/helpers/Api.php` we have `5.3.3`
 
 ## When releasing a first beta
 
-### piwik-package build script
+### matomo-package build script
 
-* [in `scripts/build.sh`](https://github.com/piwik/piwik-package/blob/master/scripts/build-package.sh), edit `CURRENT_LATEST_MAJOR_VERSION` and set it to the new major release eg. `4`
+* [in `scripts/build.sh`](https://github.com/matomo-org/matomo-package/blob/master/scripts/build-package.sh), edit `CURRENT_LATEST_MAJOR_VERSION` and set it to the new major release eg. `4`
 
-### developer.piwik.org
+### developer.matomo.org
 
-* Follow steps as described in README.md: https://github.com/piwik/developer-documentation/blob/master/README.md
+* Follow steps as described in README.md: https://github.com/matomo-org/developer-documentation/blob/master/README.md
 * Start documenting new APIs and migration guide
 
 ### plugins.piwik.org
