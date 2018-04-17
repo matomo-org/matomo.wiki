@@ -51,3 +51,7 @@ Also, as soon as we start working on the next major version, we need to require 
 * Merge `3.x-dev` into master??
 
 ## When releasing
+
+## Once a LTS version expires, we remove old plugins from the Marketplace
+
+From the Marketplace, we will remove all plugins incompatible with the LTS version or latest stable. So around 12 months after the release of a stable version (for example Matomo 5), when the LTS for Matomo 4 period ends, we start removing plugins that are no compatible with Matomo 4 or Matomo 5.
