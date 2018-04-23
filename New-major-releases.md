@@ -41,6 +41,7 @@ Also, as soon as we start working on the next major version, we need to require 
 ### developer.matomo.org
 
 * Follow steps as described in README.md: https://github.com/matomo-org/developer-documentation/blob/master/README.md
+* Replace all mentions of eg. `3.x-dev` by `4.x-dev` in the docs (for example [this page](https://github.com/matomo-org/developer-documentation/pull/233/files))
 * Start documenting new APIs and migration guide
 
 ### plugins.piwik.org
