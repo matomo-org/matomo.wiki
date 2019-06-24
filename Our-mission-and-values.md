@@ -1,6 +1,6 @@
 # Matomo mission statement
 
-“To create the leading Free and open source analytics platform, and to support global organisations and communities to keep full control over their data.”
+> To create, as a community, the leading international open source digital analytics platform, that gives every user full control of their data.”
 
 # Our values
 
