@@ -13,10 +13,11 @@ Also, as soon as we start working on the next major version, we need to require 
 ### Matomo
 
 * Create a new branch that follows our standard, eg `4.x-dev` if next new major release will be `4`.
-* Create new release channels to give users the options to stay on Matomo 3 or Matomo 3 beta in `plugins/CoreUpdater/ReleaseChannel/` 
+* Create new release channels to give users the options to stay on Matomo 4 or Matomo 4 beta in `plugins/CoreUpdater/ReleaseChannel/`. Remove the previous release channel eg Matomo 3 in this case.
 * Update the `notifyWhenPhpVersionIsEOL` method so the notification pushes users to upgrade their PHP version to the latest. Refs https://github.com/matomo-org/matomo/issues/8847 
 * Update the `getNextRequiredMinimumPHP` so that users not on the minimum required PHP version for the next major Matomo will see a warning in the admin pages
-* Travis CI, see what we did for Matomo 3 in https://github.com/matomo-org/matomo/pull/8452#discussion-diff-35731015L93
+* Adjust required PHP version in travis tests yml
+* Travis CI, see what we did for Matomo 3 in https://github.com/matomo-org/matomo/pull/8452#discussion-diff-35731015L93 and https://github.com/matomo-org/travis-scripts/pull/53
 * Create the `PULL_REQUEST_TEMPLATE` similar to https://github.com/matomo-org/matomo/pull/12412/files
 
 ### api.matomo.org
@@ -32,6 +33,8 @@ Also, as soon as we start working on the next major version, we need to require 
 * Search for `5.` or `7.` in the codebase
 * for example in `app/helpers/Api.php` we have `5.3.3`
 
+See https://github.com/matomo-org/matomo-marketplace/wiki/New-Piwik-version
+
 ## When releasing a first beta
 
 ### matomo-package build script
@@ -40,7 +43,7 @@ Also, as soon as we start working on the next major version, we need to require 
 
 ### developer.matomo.org
 
-* Follow steps as described in README.md: https://github.com/matomo-org/developer-documentation/blob/master/README.md
+* Follow steps as described in README.md: https://github.com/matomo-org/developer-documentation/#how-to-add-docs-for-a-new-matomo-version
 * Replace all mentions of eg. `3.x-dev` by `4.x-dev` in the docs (for example [this page](https://github.com/matomo-org/developer-documentation/pull/233/files))
 * Start documenting new APIs and migration guide
 
