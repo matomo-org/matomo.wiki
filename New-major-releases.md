@@ -13,12 +13,14 @@ Also, as soon as we start working on the next major version, we need to require 
 ### Matomo
 
 * Create a new branch that follows our standard, eg `4.x-dev` if next new major release will be `4`.
+* Create this new branch also for every plugin, increase the required Matomo version to eg `"matomo": ">=4.0.0-b1,<5.0.0-b1"` and set the version number to `4.0.0`
 * Create new release channels to give users the options to stay on Matomo 4 or Matomo 4 beta in `plugins/CoreUpdater/ReleaseChannel/`. Remove the previous release channel eg Matomo 3 in this case.
 * Update the `notifyWhenPhpVersionIsEOL` method so the notification pushes users to upgrade their PHP version to the latest. Refs https://github.com/matomo-org/matomo/issues/8847 
 * Update the `getNextRequiredMinimumPHP` so that users not on the minimum required PHP version for the next major Matomo will see a warning in the admin pages
 * Adjust required PHP version in travis tests yml
 * Travis CI, see what we did for Matomo 3 in https://github.com/matomo-org/matomo/pull/8452#discussion-diff-35731015L93 and https://github.com/matomo-org/travis-scripts/pull/53
 * Create the `PULL_REQUEST_TEMPLATE` similar to https://github.com/matomo-org/matomo/pull/12412/files
+* Once the build for 4.x-dev succeeds, make it the default branch for Matomo and all plugins
 
 ### api.matomo.org
 
