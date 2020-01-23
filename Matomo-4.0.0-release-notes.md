@@ -1,1 +1,4 @@
 Doc to keep track of important 4.0.0 release notes.
+
+* Mention dropped support for IE 10 for the Matomo App (not tracking)
+* Mention we dropped tracking support for older browsers like IE6 or IE7 that don't support `JSON` API
