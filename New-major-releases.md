@@ -25,6 +25,7 @@ Also, as soon as we start working on the next major version, we need to require 
 ### api.matomo.org
 
 * In config add new release channels for this version. For example when new major release is `4` as in `4.0.0` we need to add `latest_4x` and `latest_4x_beta` release channels. We only need to add them for now, they can point to the same files as `latest_beta` and `latest_stable` for now. The Marketplace will use these release channels to check for latest available versions.
+* In the getLatestVersion API method request the required PHP version for the new major version
 
 ### demo.matomo.org
 
