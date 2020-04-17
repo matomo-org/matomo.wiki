@@ -63,3 +63,40 @@ Will now close this issue as won't fix.
 
 ##  can't reproduce issue, ask everyone, add "Cant reproduce" tag 
 
+Thanks for reporting this issue. 
+Unfortunately we're unable to reproduce the problem. 
+**If anyone is reading this and has seen this behaviour, please leave a comment and a screenshot (and ideally how you managed to reproduce).**
+If we don't hear more about this issue, we will close it later. Thanks!
+
+##  error 500, ask message --> Comment (not close) 
+
+Thanks for the report. It sounds like there is an error on the Matomo server and that the PHP process is failing with an error. Could you check your Web server error.log for the actual error message(s) logged by the server? Once we see the error messages we will likely be able to understand where the problem is from. Looking forward to investigating further. 
+
+##  old issue, likely not active ---> Closing 
+
+Thanks for contributing to this issue. As it has been a few months since the last activity and we believe this is likely not an issue anymore, we will now close this. If that's not the case, please do feel free to either reopen this issue or [open a new one](https://developer.matomo.org/guides/core-team-workflow#submitting-a-bug-report). We will gladly take a look again!
+
+##  please ask in forums 
+
+Thanks for reaching out. Unfortunately we cannot provide support to this particular issue by email, however can you please ask in our forums here: https://forum.matomo.org/ - Someone might be able to assist you there.
+
+
+##  Premium feature support --> Close + explain 
+
+Hi there, Thank you for creating the issue. To request support for a [Premium Feature](http://plugins.matomo.org/premium) please contact shop at innocraft.com or ask in the Premium Features forum here: https://forum.matomo.org/c/premium-features
+
+Looking forward to helping you there. Closing this issue now. Thanks. 
+
+##  Pull request more than 1 month old 
+Thank you for this proposed pull request.
+
+Because it was last updated more than one month ago, it is our policy to close pull requests opened for a long time without updates. If you would like to continue work on the pull request, please simply ping us to have it re-opened (after you have pushed a new commit).
+
+We hope you understand this and we look forward to seeing an update from you on this pull request or another one!
+
+Thanks.
+## upgrade Matomo to likely fix issue --> Close issue then 
+Thank you for the report :+1:  To likely fix the issue, could you upgrade to the latest Matomo version?
+see https://matomo.org/docs/update/ 
+
+if you still experience this issue afterwards, please re-open this and post a comment. Thanks!
