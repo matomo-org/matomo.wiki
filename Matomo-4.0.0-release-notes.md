@@ -4,3 +4,7 @@ Doc to keep track of important 4.0.0 release notes.
 * Mention we dropped tracking support for older browsers like IE6 or IE7 that don't support `JSON` API
 * Dropped support for LoginHttpAuth
 * Deprecation of page generation time metric
+* Limit action names (including event name, category, action, etc) in https://github.com/matomo-org/matomo/issues/14535
+
+Todo also:
+* Document the new data limit from https://github.com/matomo-org/matomo/issues/14535 in https://matomo.org/docs/data-limits/
