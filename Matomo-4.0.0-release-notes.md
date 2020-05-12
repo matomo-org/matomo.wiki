@@ -9,3 +9,9 @@ Doc to keep track of important 4.0.0 release notes.
 
 Todo also:
 * Document the new data limit from https://github.com/matomo-org/matomo/issues/14535 in https://matomo.org/docs/data-limits/
+
+## Downgrading to Matomo 3
+
+SQLs to undo changes in Matomo 4:
+
+```s
