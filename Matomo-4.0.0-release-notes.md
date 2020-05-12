@@ -15,6 +15,11 @@ Todo also:
 SQLs to undo schema changes made in Matomo 4 in order to downgrade to Matomo 3:
 
 ```sql
-ALTER TABLE piwik_user ADD COLUMN token_auth CHAR(32) NOT NULL;
-UPDATE piwik_user set token_auth = MD5(CONCAT(NOW(), UUID()));
+ALTER TABLE matomo_user ADD COLUMN alias VARCHAR(45) NOT NULL;
+ALTER TABLE matomo_user ADD COLUMN token_auth CHAR(32) NOT NULL;
+UPDATE matomo_user set token_auth = MD5(CONCAT(NOW(), UUID()));
+
+ALTER TABLE `matomo_log_link_visit_action` CHANGE `pageview_position` `interaction_position` MEDIUMINT UNSIGNED DEFAULT NULL;
 ```
+
+Replace the DB talbe prefix `matomo_` as needed.
