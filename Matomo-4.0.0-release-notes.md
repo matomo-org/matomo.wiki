@@ -49,6 +49,7 @@ ALTER TABLE matomo_user ADD COLUMN token_auth CHAR(32) NOT NULL;
 UPDATE matomo_user set token_auth = MD5(CONCAT(NOW(), UUID()));
 
 ALTER TABLE `matomo_log_link_visit_action` CHANGE `pageview_position` `interaction_position` MEDIUMINT UNSIGNED DEFAULT NULL;
+UPDATE matomo_option set option_value = '3.13.5' where option_value = '4.0.0-b1';
 ```
 
 Replace the DB talbe prefix `matomo_` as needed.
