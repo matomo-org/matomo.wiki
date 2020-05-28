@@ -52,7 +52,7 @@ ALTER TABLE matomo_log_visit ADD COLUMN config_gears TINYINT(1) NOT NULL;
 ALTER TABLE matomo_log_visit ADD COLUMN config_director TINYINT(1) NOT NULL;
 
 ALTER TABLE `matomo_log_link_visit_action` CHANGE `pageview_position` `interaction_position` MEDIUMINT UNSIGNED DEFAULT NULL;
-UPDATE matomo_option set option_value = '3.13.5' where option_value = '4.0.0-b1';
+UPDATE matomo_option set option_value = '3.13.6' where option_value like '4.0.0%';
 ```
 
 Replace the DB table prefix `matomo_` as needed.
