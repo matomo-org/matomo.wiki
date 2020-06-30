@@ -44,16 +44,4 @@ e.g. `divisibleby(2)` becomes `divisible by(2)`
 
 SQLs to undo schema changes made in Matomo 4 in order to downgrade to Matomo 3:
 
-```sql
-ALTER TABLE matomo_user ADD COLUMN alias VARCHAR(45) NOT NULL;
-ALTER TABLE matomo_user ADD COLUMN token_auth CHAR(32) NOT NULL;
-UPDATE matomo_user set token_auth = MD5(CONCAT(NOW(), UUID()));
-
-ALTER TABLE matomo_log_visit ADD COLUMN config_gears TINYINT(1) NOT NULL;
-ALTER TABLE matomo_log_visit ADD COLUMN config_director TINYINT(1) NOT NULL;
-
-ALTER TABLE `matomo_log_link_visit_action` CHANGE `pageview_position` `interaction_position` MEDIUMINT UNSIGNED DEFAULT NULL;
-UPDATE matomo_option set option_value = '3.13.6' where option_value like '4.0.0%';
-```
-
-Replace the DB table prefix `matomo_` as needed.
+see https://matomo.org/faq/how-to/how-do-i-downgrade-from-matomo-4-to-matomo-3/
