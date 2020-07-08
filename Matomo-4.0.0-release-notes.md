@@ -7,6 +7,7 @@ Doc to keep track of important 4.0.0 release notes.
 * Limit action names (including event name, category, action, etc) in https://github.com/matomo-org/matomo/issues/14535
 * PHP tracker will throw exceptions on error https://github.com/matomo-org/matomo-php-tracker/pull/65 
 * Log importer now requires Python 3
+* "Not contains" and "Not equals" segment comparison now behaving differently https://github.com/matomo-org/matomo/pull/16172
 
 Todo also:
 * Document the new data limit from https://github.com/matomo-org/matomo/issues/14535 in https://matomo.org/docs/data-limits/
