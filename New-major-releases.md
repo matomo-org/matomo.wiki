@@ -1,5 +1,11 @@
 Short guide on what to do when working on a new major release
 
+## Moving core plugins to the Marketplace
+
+For any plugin that will be moved to the marketplace make sure the plugin has a `plugin.json` file and a fixed version number set. We would set the version number to the current core version and it should not be needed to increase that version number. This should ensure Matomo will find the plugin on the marketplace.
+
+We should also add an update/migration similar to this for the plugin: https://github.com/matomo-org/matomo/pull/16323/files (could refactor code to make it reusable by passing plugin names as an array).
+
 ## When starting to work on the next major release
 
 ### The previous version becomes LTS and we take it seriously
