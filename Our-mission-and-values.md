@@ -10,7 +10,3 @@
 1. Data ownership
 1. Privacy
 1. Kaizen (改善): continuous improvement 
-
-# Discussing our mission and values
-
-Feel free to post your feedback in this issue: https://github.com/matomo-org/matomo/issues/8518 (Request For Comment)
