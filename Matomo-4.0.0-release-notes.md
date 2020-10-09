@@ -1,17 +1,7 @@
 Doc to keep track of important 4.0.0 release notes.
 
-* Mention dropped support for IE 10 for the Matomo App (not tracking)
-* Mention we dropped tracking support for older browsers like IE6 or IE7 that don't support `JSON` API
-* Dropped support for LoginHttpAuth
-* Deprecation of page generation time metric
-* Limit action names (including event name, category, action, etc) in https://github.com/matomo-org/matomo/issues/14535
-* PHP tracker will throw exceptions on error https://github.com/matomo-org/matomo-php-tracker/pull/65 
-* Log importer now requires Python 3
-* "Not contains" and "Not equals" segment comparison now behaving differently https://github.com/matomo-org/matomo/pull/16172
-* When embedding reports (widgets) into a different site, it is no longer possible to use authentication tokens of users with at least write access  https://github.com/matomo-org/matomo/pull/16263
- 
-Todo also:
-* Document the new data limit from https://github.com/matomo-org/matomo/issues/14535 in https://matomo.org/docs/data-limits/
+* 
+* See beta changelog for all the details: https://matomo.org/changelog/matomo-4-0-0-b2/
 
 ## Migrating templates to Twig 3
 
