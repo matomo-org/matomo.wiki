@@ -3,6 +3,10 @@
 Matomo is a free web analytics tool that provides you with detailed reports on your website's visitors, your marketing campaigns and much more. Matomo is a **free/libre** alternative to Google Analytics, available in 
 **53 languages**, and has been downloaded more than **1 million times**!
 
+## Our mission and values
+
+See [https://developer.matomo.org/guides/our-mission](https://developer.matomo.org/guides/our-mission)
+
 ## Getting started
 
 1. Download the latest release ([.zip](https://builds.matomo.org/piwik-latest.zip), [.tar.gz](https://builds.matomo.org/piwik-latest.tar.gz))
